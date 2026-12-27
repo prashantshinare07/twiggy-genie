@@ -1,0 +1,25 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local tools and editor files
+.vscode/
+.idea/
+.DS_Store
+*.local
+
+# Firebase local configuration
+.firebase/
